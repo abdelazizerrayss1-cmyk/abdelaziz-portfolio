@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://errayss_g80.com/sitemap.xml
